@@ -1,6 +1,6 @@
 **Domain 1: Architecture and Data Snowflake**
 Objective 1.1: Understand Snowflake Architecture
-Virtual Warehouses, Compute, and Storage: In Snowflake, virtual warehouses are compute resources that execute queries. Compute refers to the processing power while storage pertains to data storage. The separation of compute and storage allows for scalable performance. Virtual warehouses can be dynamically resized or paused as needed. Review the [official documentation on Virtual Warehouses](https://docs.snowflake.com/en/user-guide/warehouses-intro.html) for deeper insights into their functionality.
+Virtual Warehouses, Compute, and Storage: In Snowflake, virtual warehouses are compute resources that execute queries. Compute refers to the processing power while storage pertains to data storage. The separation of compute and storage allows for scalable performance. Virtual warehouses can be dynamically resized or paused as needed. Review the [official documentation on Virtual Warehouses](https://docs.snowflake.com/en/user-guide/warehouses) for deeper insights into their functionality.
 
 **Architecture Components:** Snowflake's architecture consists of various components. Databases are logical containers that hold schemas, which further organize tables. Stages are used for data loading and unloading, and can be internal or external. Understanding these components is vital for effective usage of Snowflake. The [Snowflake Architecture overview](https://docs.snowflake.com/en/user-guide/intro.html#snowflake-architecture) provides an in-depth exploration.
 
